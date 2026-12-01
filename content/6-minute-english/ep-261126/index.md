@@ -1,7 +1,7 @@
 +++
 title = "Is Gen Z getting less intelligent?"
-date = "2026-11-29T23:03:52.989Z"
-lastmod = "2026-11-29T23:03:52.989Z"
+date = "2026-12-01T07:38:48.141Z"
+lastmod = "2026-12-01T07:38:48.141Z"
 type = "6-minute-english"
 draft = false
 categories = ["English"]
