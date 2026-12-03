@@ -1,0 +1,15 @@
+{
+  "originalAddress": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261203",
+  "title": "Is ignoring someone ever OK?",
+  "date": "2026-12-03T00:00:00Z",
+  "episodeCode": "261203",
+  "audioUrl": "https://downloads.bbc.co.uk/learningenglish/features/6min/261203_6_minute_english_is_ignoring_someone_ever_ok_download.mp3",
+  "transcriptUrl": "https://downloads.bbc.co.uk/learningenglish/features/6min/261203_6_minute_english_is_ignoring_someone_ever_ok_transcript.pdf",
+  "files": {
+    "audio": "tmp/ep-261203/audio.mp3",
+    "transcriptPdf": "tmp/ep-261203/transcript.pdf",
+    "transcriptText": "tmp/ep-261203/transcript.txt",
+    "indexMd": "tmp/ep-261203/index.md"
+  },
+  "fetchedAt": "2026-12-03T18:45:17.945Z"
+}
