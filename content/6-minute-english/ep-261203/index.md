@@ -1,7 +1,7 @@
 +++
 title = "Is ignoring someone ever OK?"
-date = "2026-12-03T18:45:17.945Z"
-lastmod = "2026-12-03T18:45:17.945Z"
+date = "2026-12-04T23:49:20.672Z"
+lastmod = "2026-12-04T23:49:20.672Z"
 type = "6-minute-english"
 draft = false
 categories = ["English"]
