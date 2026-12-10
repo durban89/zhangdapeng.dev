@@ -7,6 +7,11 @@ description = "Learn how to correct an incorrect Git author name or email in an 
 categories = ["Development"]
 tags = ["Git", "GitHub", "Version Control", "Git Commands"]
 draft = false
+
+toc = true
+
+image = "cover.png"
+image_alt = "Git tutorial cover showing how to fix an incorrect commit author name and email using git commit amend and git push force-with-lease."
 +++
 
 ## Introduction
