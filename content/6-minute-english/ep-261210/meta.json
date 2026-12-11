@@ -1,0 +1,15 @@
+{
+  "originalAddress": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261210",
+  "title": "The future of Vietnam’s coffee",
+  "date": "2026-12-10T00:00:00Z",
+  "episodeCode": "261210",
+  "audioUrl": "https://downloads.bbc.co.uk/learningenglish/features/6min/261210_6_minute_english_the_future_of_vietnams_coffee_download.mp3",
+  "transcriptUrl": "https://downloads.bbc.co.uk/learningenglish/features/6min/261210_6_minute_english_the_future_of_vietnams_coffee_transcript.pdf",
+  "files": {
+    "audio": "tmp/ep-261210/audio.mp3",
+    "transcriptPdf": "tmp/ep-261210/transcript.pdf",
+    "transcriptText": "tmp/ep-261210/transcript.txt",
+    "indexMd": "tmp/ep-261210/index.md"
+  },
+  "fetchedAt": "2026-12-11T08:27:40.163Z"
+}
