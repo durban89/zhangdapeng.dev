@@ -25,7 +25,7 @@ proxy_hide_header X-Powered-By; # 关闭 x-powerd-by
 proxy_cookie_path / "/; Path=/; Secure; HttpOnly";
 add_header Strict-Transport-Security "max-age=63072000; includeSubdomains; preload";
 add_header X-Frame-Options SAMEORIGIN;
-add_header Content-Security-Policy  "default-src 'self' *.qeeniao.com; script-src 'self' 'unsafe-inline' 'unsafe-hashes' *.qeeniao.com https://hm.baidu.com; style-src 'self' 'unsafe-inline' 'unsafe-hashes' *.qeeniao.com";
+add_header Content-Security-Policy  "default-src 'self' *.example.com; script-src 'self' 'unsafe-inline' 'unsafe-hashes' *.example.com https://hm.baidu.com; style-src 'self' 'unsafe-inline' 'unsafe-hashes' *.example.com";
 add_header X-XSS-Protection "1; mode=block";
 add_header X-Content-Type-Options nosniff;
 add_header Cache-Control  max-age=3600;

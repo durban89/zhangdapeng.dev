@@ -21,7 +21,7 @@ aliases:
 
 ```php
 $response = Curl::to($host)
-->enableDebug('/usr/local/openresty/nginx/html/api.qeeniao.com/qeeniao/storage/logs/laravel-2017-11-03.log')
+->enableDebug('/usr/local/openresty/nginx/html/api.example.com/demo/storage/logs/laravel-2017-11-03.log')
 ->withOption('RESOLVE',['xxx.xxxx.com:443:xxx.xxx.xxx.xxx'])
 ->withData($params)->get();
 ```

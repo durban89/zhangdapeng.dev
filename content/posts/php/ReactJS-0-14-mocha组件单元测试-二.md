@@ -118,7 +118,7 @@ export function decrease(n) {
 export function fetchData(item) {
   return dispatch => {
     return new Promise((resolve, reject) => {
-      let sql = `SELECT * FROM qeeniao.user limit 0,10`;
+      let sql = `SELECT * FROM demo.user limit 0,10`;
       $.ajax({
         url: '/proxy/admin/query',
         dataType: 'json',

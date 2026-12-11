@@ -36,7 +36,7 @@ module.exports.index = function(req,res){
                     result = '';
                 }
                 var templates_data = new Object();
-                templates_data['title'] = 'Qeeniao Admin';
+                templates_data['title'] = 'Demo Admin';
                 templates_data['result'] = result;
  
                 done(null,result);
@@ -59,7 +59,7 @@ module.exports.index = function(req,res){
                     result = [];
                 }
                 var templates_data = new Object();
-                templates_data['title'] = 'Qeeniao Admin';
+                templates_data['title'] = 'Demo Admin';
                 templates_data['result'] = result;
  
                 if(result.length > 0){
@@ -75,7 +75,7 @@ module.exports.index = function(req,res){
             result = '';
         }
         var templates_data = new Object();
-        templates_data['title'] = 'Qeeniao Admin';
+        templates_data['title'] = 'Demo Admin';
         templates_data['result'] = result;
  
         res.render('admin/index',templates_data);

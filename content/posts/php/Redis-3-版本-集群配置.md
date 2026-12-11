@@ -60,7 +60,7 @@ sudo make install
 进入到src目录下面，应该会有很多你熟悉的命令文件了。
 
 ```bash
-╭─zhangdapeng@qeeniao4-HZ /usr/local/redis/src  
+╭─zhangdapeng@demo4-HZ /usr/local/redis/src  
 ╰─➤  ls
 adlist.c     bio.h      db.c           intset.c         multi.c       rand.h             redis-cli.o     sds.o           sparkline.c  util.h
 adlist.h     bio.o      db.o           intset.h         multi.o       rand.o             redis-sentinel  sentinel.c      sparkline.h  util.o

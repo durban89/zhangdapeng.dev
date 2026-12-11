@@ -22,6 +22,6 @@ Package name does not correspond to the file path
 
 多次尝试后，答案有了出路。
 
-> 右键点击src->New->Package->输入Package的名称，我这里是qeeniao.com
+> 右键点击src->New->Package->输入Package的名称，我这里是example.com
 
-然后把其他加了package qeeniao.com;的代码拖到这个目录下面就好了。
+然后把其他加了package example.com;的代码拖到这个目录下面就好了。

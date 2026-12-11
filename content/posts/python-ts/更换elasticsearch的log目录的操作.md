@@ -27,11 +27,11 @@ aliases:
 查看模板【如果返回空的json说明还是会出现.raw不存在的问题】
 
 ```bash
-curl -u logstashclient:qeeniao_logstash 'http://10.132.14.58:9200/_template/logstash?pretty=1'
+curl -u logstashclient:demo_logstash 'http://10.132.14.58:9200/_template/logstash?pretty=1'
 ```
 
 更新模板【这里我试过，然并没有卵用】
 
 ```bash
-curl -u logstashclient:qeeniao_logstash -XPUT 'http://10.132.14.58:9200/logstash' @template.json
+curl -u logstashclient:demo_logstash -XPUT 'http://10.132.14.58:9200/logstash' @template.json
 ```

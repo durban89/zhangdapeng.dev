@@ -20,7 +20,7 @@ aliases:
 针对第一个问题，执行如下的请求，大概的意思就是说，清理缓存的意思吧，试了一下果然有效了。
 
 ```bash
-curl --user es_admin:qeeniao1234 http://10.132.14.58:9200/logstash-*/_cache/clear
+curl --user es_admin:demo1234 http://10.132.14.58:9200/logstash-*/_cache/clear
 ```
 
 但是这个问题并没有解决我如下的问题，查看elasticsearch.log仍然会有第二个问题的提示，
@@ -28,7 +28,7 @@ curl --user es_admin:qeeniao1234 http://10.132.14.58:9200/logstash-*/_cache/clea
 根据Stackoverflow的查找，做了下面的请求操作。打开Kibana就没有对应类似的提示了。
 
 ```bash
-curl --user es_admin:qeeniao1234 -XPUT http://10.132.14.58:9200/_cluster/settings -d '{
+curl --user es_admin:demo1234 -XPUT http://10.132.14.58:9200/_cluster/settings -d '{
   "persistent" : {
     "indices.breaker.fielddata.limit" : "75%" 
   }

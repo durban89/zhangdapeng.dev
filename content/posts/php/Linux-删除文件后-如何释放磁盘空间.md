@@ -27,7 +27,7 @@ du -h --max-depth=1
 16K    ./lost+found
 26M    ./test.zhidetou.net
 88K    ./spider
-62M    ./mocker.qeeniao.com
+62M    ./mocker.example.com
 4.6M    ./www.zhidetou.net
 12G    ./elasticsearch
 12G    .

@@ -136,7 +136,7 @@ theapp.post('/upload/background', co.wrap(function *(ctx, next) {
   }
   //名称判断存在
   const url = ctx.config.hostDomain + '/admin/query';
-  const sql = `SELECT * FROM qeeniao.app_dft_background WHERE title = '${title}'`;
+  const sql = `SELECT * FROM demo.app_dft_background WHERE title = '${title}'`;
   const options = {
     timeout: ctx.config.httpTimeout,
     method: 'POST',
