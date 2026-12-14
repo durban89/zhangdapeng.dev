@@ -209,7 +209,7 @@ sudo chown -R deploy-user:deploy-user \
 sudo docker exec \
   -u 1001:1001 \
   -w /var/www/m.demo.cc \
-  php7234-web-qeeniao \
+  php7234-web-demo \
   php artisan laravels start -d
 ```
 
@@ -219,7 +219,7 @@ sudo docker exec \
 sudo docker exec \
   -u 1001:1001 \
   -w /var/www/m.demo.cc \
-  php7234-web-qeeniao \
+  php7234-web-demo \
   php -d disable_functions="" artisan laravels start -d
 ```
 
@@ -291,14 +291,14 @@ PID 文件：
 sudo docker exec \
   -u 1001:1001 \
   -w /var/www/m.demo.cc \
-  php7234-web-qeeniao \
+  php7234-web-demo \
   php artisan config:clear
 ```
 
 如果确认 `/app` 是当前 LaravelS 运行环境必须使用的路径，也可以考虑在容器内创建软链接：
 
 ```bash
-sudo docker exec php7234-web-qeeniao \
+sudo docker exec php7234-web-demo \
   ln -s /var/www/m.demo.cc /app
 ```
 
@@ -416,7 +416,7 @@ location @laravels {
 }
 
 upstream laravels_demo {
-    server php7234-web-qeeniao:5202;
+    server php7234-web-demo:5202;
     keepalive 16;
 }
 ```

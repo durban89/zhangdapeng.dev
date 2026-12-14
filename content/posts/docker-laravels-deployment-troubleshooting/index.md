@@ -219,7 +219,7 @@ Use `docker exec -u` to run LaravelS with the deployment user's UID and GID:
 sudo docker exec \
   -u 1001:1001 \
   -w /var/www/m.demo.cc \
-  php7234-web-qeeniao \
+  php7234-web-demo \
   php artisan laravels start -d
 ```
 
@@ -229,7 +229,7 @@ If certain PHP functions have been disabled and need to be temporarily enabled f
 sudo docker exec \
   -u 1001:1001 \
   -w /var/www/m.demo.cc \
-  php7234-web-qeeniao \
+  php7234-web-demo \
   php -d disable_functions="" artisan laravels start -d
 ```
 
@@ -303,14 +303,14 @@ If the application previously cached an old configuration, clear it after making
 sudo docker exec \
   -u 1001:1001 \
   -w /var/www/m.demo.cc \
-  php7234-web-qeeniao \
+  php7234-web-demo \
   php artisan config:clear
 ```
 
 If `/app` is intentionally required by the current runtime configuration, you can also create a symbolic link inside the container:
 
 ```bash
-sudo docker exec php7234-web-qeeniao \
+sudo docker exec php7234-web-demo \
   ln -s /var/www/m.demo.cc /app
 ```
 
@@ -428,7 +428,7 @@ location @laravels {
 }
 
 upstream laravels_demo {
-    server php7234-web-qeeniao:5202;
+    server php7234-web-demo:5202;
     keepalive 16;
 }
 ```
