@@ -1,7 +1,7 @@
 +++
 title = "The future of Vietnam’s coffee"
-date = "2026-12-14T07:00:55.783Z"
-lastmod = "2026-12-14T07:00:55.783Z"
+date = "2026-12-15T13:16:05.363Z"
+lastmod = "2026-12-15T13:16:05.363Z"
 type = "6-minute-english"
 draft = false
 categories = ["English"]
