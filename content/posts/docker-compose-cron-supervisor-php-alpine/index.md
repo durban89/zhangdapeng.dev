@@ -9,7 +9,7 @@ categories = ["Development"]
 
 toc = true
 
-image = "cover.jpg"
+image = "cover.png"
 image_alt = "Docker Compose architecture with PHP Alpine containers, Supervisor process management, Cron scheduled tasks, and Laravel queue workers."
 +++
 

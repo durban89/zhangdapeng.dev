@@ -7,7 +7,7 @@ description = "介绍如何在 Docker Compose 中使用独立 Worker 容器运�
 tags = ["Docker", "Docker Compose", "PHP", "Alpine Linux", "Supervisor", "Cron", "Laravel"]
 categories = ["Development"]
 
-image = "cover.jpg"
+image = "cover.png"
 image_alt = "Docker Compose architecture with PHP Alpine containers, Supervisor process management, Cron scheduled tasks, and Laravel queue workers."
 +++
 
