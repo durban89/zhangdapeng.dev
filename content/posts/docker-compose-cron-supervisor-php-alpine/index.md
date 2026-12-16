@@ -35,7 +35,7 @@ Assume the existing Docker Compose configuration contains a PHP-FPM service:
 
 ```yaml
 php7234-web-demo:
-  image: registry-vpc.cn-hangzhou.aliyuncs.com/space-qn/web-php-7.2.34:1.0.1
+  image: registry-vpc.cn-hangzhou.aliyuncs.com/demo/web-php-7.2.34:1.0.1
   container_name: php7234-web-demo
   restart: always
   ulimits:
@@ -54,7 +54,7 @@ Instead of running Cron and queue workers inside this container, create a separa
 
 ```yaml
 php7234-cron-demo:
-  image: registry-vpc.cn-hangzhou.aliyuncs.com/space-qn/web-php-7.2.34:1.0.1
+  image: registry-vpc.cn-hangzhou.aliyuncs.com/demo/web-php-7.2.34:1.0.1
   container_name: php7234-cron-demo
   restart: always
 
@@ -219,7 +219,7 @@ demo-crontab/
 └── supervisor/
     └── queue.ini
 
-ikoudai/
+demo/
 ├── artisan
 ├── app/
 ├── storage/
@@ -248,8 +248,8 @@ ln -s /var/www/demo-crontab/supervisor/queue.ini \
 Another project can be linked in the same way:
 
 ```bash
-ln -s /var/www/ikoudai/supervisor/worker.ini \
-  ./worker/supervisor/ikoudai-worker.ini
+ln -s /var/www/demo/supervisor/worker.ini \
+  ./worker/supervisor/demo-worker.ini
 ```
 
 **An important detail about symbolic links:**

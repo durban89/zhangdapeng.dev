@@ -35,7 +35,7 @@ image_alt = "Docker Compose architecture with PHP Alpine containers, Supervisor 
 
 ```yaml
 php7234-web-demo:
-  image: registry-vpc.cn-hangzhou.aliyuncs.com/space-qn/web-php-7.2.34:1.0.1
+  image: registry-vpc.cn-hangzhou.aliyuncs.com/demo/web-php-7.2.34:1.0.1
   container_name: php7234-web-demo
   restart: always
   ulimits:
@@ -54,7 +54,7 @@ php7234-web-demo:
 
 ```yaml
 php7234-cron-demo:
-  image: registry-vpc.cn-hangzhou.aliyuncs.com/space-qn/web-php-7.2.34:1.0.1
+  image: registry-vpc.cn-hangzhou.aliyuncs.com/demo/web-php-7.2.34:1.0.1
   container_name: php7234-cron-demo
   restart: always
 
@@ -230,7 +230,7 @@ demo-crontab/
 └── supervisor/
     └── queue.ini
 
-ikoudai/
+demo/
 ├── artisan
 ├── app/
 ├── storage/
@@ -259,8 +259,8 @@ ln -s /var/www/demo-crontab/supervisor/queue.ini \
 其他项目也可以使用相同的方式：
 
 ```bash
-ln -s /var/www/ikoudai/supervisor/worker.ini \
-  ./worker/supervisor/ikoudai-worker.ini
+ln -s /var/www/demo/supervisor/worker.ini \
+  ./worker/supervisor/demo-worker.ini
 ```
 
 **这里有一个非常重要的细节：软链接的目标路径应该使用容器内部路径，而不是宿主机路径。**

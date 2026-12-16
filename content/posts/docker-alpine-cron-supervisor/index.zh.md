@@ -36,7 +36,7 @@ image_alt = "Docker Alpine Linux 容器架构，展示 PHP CLI、BusyBox Cron、
 
 ```yaml
 php7234-cron-demo:
-  image: registry-vpc.cn-hangzhou.aliyuncs.com/space-qn/web-php-7.2.34:1.0.1
+  image: registry-vpc.cn-hangzhou.aliyuncs.com/demo/web-php-7.2.34:1.0.1
   container_name: php7234-cron-demo
   restart: always
   command:
