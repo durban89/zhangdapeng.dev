@@ -29,15 +29,15 @@ image_alt = "Diagnosing long-running Laravel scheduled tasks on Linux using ps a
 首先，通过以下命令查找 Laravel 定时任务：
 
 ```bash
-ps -ef | grep qeeniao:push-message
+ps -ef | grep demo:push-message
 ```
 
 得到类似下面的输出：
 
 ```text
-nobody 943268 897747 0 Dec15 ? 00:00:00 sh -c (touch /var/www/qeeniao-crontab/storage/framework/schedule-f71a37a22341efc6dc263803c02e70cc4cf65840; '/usr/local/bin/php' 'artisan' 'qeeniao:push-message' 0; rm /var/www/qeeniao-crontab/storage/framework/schedule-f71a37a22341efc6dc263803c02e70cc4cf65840) > '/dev/null' 2>&1 &
+nobody 943268 897747 0 Dec15 ? 00:00:00 sh -c (touch /var/www/demo-crontab/storage/framework/schedule-f71a37a22341efc6dc263803c02e70cc4cf65840; '/usr/local/bin/php' 'artisan' 'demo:push-message' 0; rm /var/www/demo-crontab/storage/framework/schedule-f71a37a22341efc6dc263803c02e70cc4cf65840) > '/dev/null' 2>&1 &
 
-nobody 943270 943268 0 Dec15 ? 00:00:02 /usr/local/bin/php artisan qeeniao:push-message 0
+nobody 943270 943268 0 Dec15 ? 00:00:02 /usr/local/bin/php artisan demo:push-message 0
 ```
 
 这里实际上存在两个进程：
@@ -54,7 +54,7 @@ nobody 943270 943268 0 Dec15 ? 00:00:02 /usr/local/bin/php artisan qeeniao:push-
     |
     └── 943270 (PHP)
             |
-            └── qeeniao:push-message 0
+            └── demo:push-message 0
 ```
 
 其中，PHP 进程才是真正执行业务逻辑的进程。
@@ -100,7 +100,7 @@ ps -eo pid,lstart,etime,cmd | grep 943270
 示例输出：
 
 ```text
-943270 Tue Dec 15 18:32:01 2026 16:03:52 /usr/local/bin/php artisan qeeniao:push-message 0
+943270 Tue Dec 15 18:32:01 2026 16:03:52 /usr/local/bin/php artisan demo:push-message 0
 ```
 
 这里有两个重要字段：
@@ -220,7 +220,7 @@ nanosleep({tv_sec=10, tv_nsec=0}
 当前执行的命令是：
 
 ```bash
-php artisan qeeniao:push-message 0
+php artisan demo:push-message 0
 ```
 
 从系统调用来看，它更像是一个常驻后台 Worker，而不是执行一次就退出的普通 Artisan 命令。
@@ -269,11 +269,11 @@ while (true) {
 
 ```bash
 sh -c (
-    touch /var/www/qeeniao-crontab/storage/framework/schedule-f71a37a22341efc6dc263803c02e70cc4cf65840;
+    touch /var/www/demo-crontab/storage/framework/schedule-f71a37a22341efc6dc263803c02e70cc4cf65840;
 
-    '/usr/local/bin/php' 'artisan' 'qeeniao:push-message' 0;
+    '/usr/local/bin/php' 'artisan' 'demo:push-message' 0;
 
-    rm /var/www/qeeniao-crontab/storage/framework/schedule-f71a37a22341efc6dc263803c02e70cc4cf65840
+    rm /var/www/demo-crontab/storage/framework/schedule-f71a37a22341efc6dc263803c02e70cc4cf65840
 ) > '/dev/null' 2>&1 &
 ```
 
@@ -362,14 +362,14 @@ Supervisor 可以负责管理长期运行的 PHP 进程，并在进程意外退�
 例如：
 
 ```ini
-[program:qeeniao-push-message]
-command=/usr/local/bin/php /var/www/qeeniao-crontab/artisan qeeniao:push-message 0
-directory=/var/www/qeeniao-crontab
+[program:demo-push-message]
+command=/usr/local/bin/php /var/www/demo-crontab/artisan demo:push-message 0
+directory=/var/www/demo-crontab
 autostart=true
 autorestart=true
 user=nobody
 redirect_stderr=true
-stdout_logfile=/var/log/qeeniao-push-message.log
+stdout_logfile=/var/log/demo-push-message.log
 stopwaitsecs=60
 ```
 
@@ -428,7 +428,7 @@ Laravel 定时任务运行十几个小时，并不一定代表程序出现了故
 4. 通过 `poll()` 观察到进程正在等待 Socket 数据。
 5. 通过 `nanosleep()` 发现程序存在 10 秒的休眠间隔。
 
-综合这些信息，可以判断 `qeeniao:push-message` 很可能采用了数据库轮询的常驻 Worker 模式，而不是执行一次就退出的普通命令。
+综合这些信息，可以判断 `demo:push-message` 很可能采用了数据库轮询的常驻 Worker 模式，而不是执行一次就退出的普通命令。
 
 **最重要的一点：进程运行时间长，并不代表进程已经卡死。在终止一个长期运行的进程之前，应该先检查它实际执行的系统调用和应用程序逻辑。**
 

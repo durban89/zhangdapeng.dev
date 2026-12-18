@@ -27,15 +27,15 @@ In this article, we will investigate a real-world Laravel scheduled task using L
 Suppose you run:
 
 ```bash
-ps -ef | grep qeeniao:push-message
+ps -ef | grep demo:push-message
 ```
 
 And get the following output:
 
 ```text
-nobody 943268 897747 0 Dec15 ? 00:00:00 sh -c (touch /var/www/qeeniao-crontab/storage/framework/schedule-f71a37a22341efc6dc263803c02e70cc4cf65840; '/usr/local/bin/php' 'artisan' qeeniao:push-message 0; rm /var/www/qeeniao-crontab/storage/framework/schedule-f71a37a22341efc6dc263803c02e70cc4cf65840) > '/dev/null' 2>&1 &
+nobody 943268 897747 0 Dec15 ? 00:00:00 sh -c (touch /var/www/demo-crontab/storage/framework/schedule-f71a37a22341efc6dc263803c02e70cc4cf65840; '/usr/local/bin/php' 'artisan' demo:push-message 0; rm /var/www/demo-crontab/storage/framework/schedule-f71a37a22341efc6dc263803c02e70cc4cf65840) > '/dev/null' 2>&1 &
 
-nobody 943270 943268 0 Dec15 ? 00:00:02 /usr/local/bin/php artisan qeeniao:push-message 0
+nobody 943270 943268 0 Dec15 ? 00:00:02 /usr/local/bin/php artisan demo:push-message 0
 ```
 
 There are two processes here:
@@ -52,7 +52,7 @@ The relationship is:
     |
     └── 943270 (PHP)
             |
-            └── qeeniao:push-message 0
+            └── demo:push-message 0
 ```
 
 The PHP process is the one actually executing the Laravel command.
@@ -98,7 +98,7 @@ ps -eo pid,lstart,etime,cmd | grep 943270
 Example output:
 
 ```text
-943270 Tue Dec 15 18:32:01 2026 16:03:52 /usr/local/bin/php artisan qeeniao:push-message 0
+943270 Tue Dec 15 18:32:01 2026 16:03:52 /usr/local/bin/php artisan demo:push-message 0
 ```
 
 The two important fields are:
@@ -210,7 +210,7 @@ Note that a single `nanosleep()` observation does not independently prove an inf
 The command:
 
 ```bash
-php artisan qeeniao:push-message 0
+php artisan demo:push-message 0
 ```
 
 appears to behave like a continuously running background worker.
@@ -254,11 +254,11 @@ The parent shell process contains a command similar to:
 
 ```bash
 sh -c (
-    touch /var/www/qeeniao-crontab/storage/framework/schedule-f71a37a22341efc6dc263803c02e70cc4cf65840;
+    touch /var/www/demo-crontab/storage/framework/schedule-f71a37a22341efc6dc263803c02e70cc4cf65840;
 
-    '/usr/local/bin/php' 'artisan' 'qeeniao:push-message' 0;
+    '/usr/local/bin/php' 'artisan' 'demo:push-message' 0;
 
-    rm /var/www/qeeniao-crontab/storage/framework/schedule-f71a37a22341efc6dc263803c02e70cc4cf65840
+    rm /var/www/demo-crontab/storage/framework/schedule-f71a37a22341efc6dc263803c02e70cc4cf65840
 ) > '/dev/null' 2>&1 &
 ```
 
@@ -343,14 +343,14 @@ Supervisor can manage long-running PHP processes and automatically restart them 
 Example configuration:
 
 ```ini
-[program:qeeniao-push-message]
-command=/usr/local/bin/php /var/www/qeeniao-crontab/artisan qeeniao:push-message 0
-directory=/var/www/qeeniao-crontab
+[program:demo-push-message]
+command=/usr/local/bin/php /var/www/demo-crontab/artisan demo:push-message 0
+directory=/var/www/demo-crontab
 autostart=true
 autorestart=true
 user=nobody
 redirect_stderr=true
-stdout_logfile=/var/log/qeeniao-push-message.log
+stdout_logfile=/var/log/demo-push-message.log
 stopwaitsecs=60
 ```
 
@@ -398,7 +398,7 @@ In this investigation, the process information and `strace` output provided seve
 4. `poll()` showed that the process was waiting for socket activity.
 5. `nanosleep()` revealed a 10-second sleep interval.
 
-Together, these observations strongly indicate that `qeeniao:push-message` behaves like a polling-based background worker rather than a command that executes once and exits.
+Together, these observations strongly indicate that `demo:push-message` behaves like a polling-based background worker rather than a command that executes once and exits.
 
 The key lesson is simple:
 

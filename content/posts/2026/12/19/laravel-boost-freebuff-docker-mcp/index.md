@@ -52,7 +52,7 @@ My environment uses the following configuration:
 | PHP | 8.5.13 |
 | Container | web_php85 |
 | Container user | www-data |
-| Application directory | /var/www/yingwu-server |
+| Application directory | /var/www/demo-server |
 | MCP transport | stdio |
 
 Install Laravel Boost:
@@ -60,7 +60,7 @@ Install Laravel Boost:
 ```bash
 sudo docker exec -it \
   -u www-data \
-  -w /var/www/yingwu-server \
+  -w /var/www/demo-server \
   web_php85 \
   composer require laravel/boost --dev
 ```
@@ -70,7 +70,7 @@ Initialize Laravel Boost:
 ```bash
 sudo docker exec -it \
   -u www-data \
-  -w /var/www/yingwu-server \
+  -w /var/www/demo-server \
   web_php85 \
   php artisan boost:install
 ```
@@ -99,7 +99,7 @@ My original Docker command looks like this:
 ```bash
 sudo docker exec -it \
   -u www-data \
-  -w /var/www/yingwu-server \
+  -w /var/www/demo-server \
   web_php85 \
   php artisan boost:install
 ```
@@ -124,7 +124,7 @@ The correct Docker command is:
 ```bash
 docker exec -i \
   -u www-data \
-  -w /var/www/yingwu-server \
+  -w /var/www/demo-server \
   web_php85 \
   php artisan boost:mcp
 ```
@@ -150,7 +150,7 @@ Create `.agents/mcp.json` with the following configuration:
         "-u",
         "www-data",
         "-w",
-        "/var/www/yingwu-server",
+        "/var/www/demo-server",
         "web_php85",
         "php",
         "-d",
@@ -168,7 +168,7 @@ This configuration tells Freebuff to:
 1. Execute Docker on the host machine.
 2. Connect to the `web_php85` container.
 3. Run the process as `www-data`.
-4. Switch to `/var/www/yingwu-server`.
+4. Switch to `/var/www/demo-server`.
 5. Start Laravel Boost's MCP server.
 
 The `-d display_errors=0` parameter will be explained in the troubleshooting section.
@@ -240,7 +240,7 @@ The complete command becomes:
 ```bash
 docker exec -i \
   -u www-data \
-  -w /var/www/yingwu-server \
+  -w /var/www/demo-server \
   web_php85 \
   php -d display_errors=0 \
   artisan boost:mcp
@@ -259,7 +259,7 @@ Before starting Freebuff, execute the exact command manually:
 ```bash
 docker exec -i \
   -u www-data \
-  -w /var/www/yingwu-server \
+  -w /var/www/demo-server \
   web_php85 \
   php -d display_errors=0 \
   artisan boost:mcp
@@ -589,7 +589,7 @@ For more structured team conventions, create a Markdown file inside:
 For example:
 
 ```text
-.ai/guidelines/yingwu-conventions.md
+.ai/guidelines/demo-conventions.md
 ```
 
 A sample guideline file:
@@ -653,7 +653,7 @@ After adding or changing guidelines, synchronize Laravel Boost:
 ```bash
 sudo docker exec -it \
   -u www-data \
-  -w /var/www/yingwu-server \
+  -w /var/www/demo-server \
   web_php85 \
   php artisan boost:update
 ```

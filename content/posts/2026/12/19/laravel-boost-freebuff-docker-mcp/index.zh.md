@@ -38,7 +38,7 @@ Laravel Boost 可以为 AI 编码工具提供 Laravel 项目的上下文信息�
 | PHP | 8.5.13 |
 | Freebuff CLI | 0.2.39 |
 | Docker 容器 | `web_php85` |
-| 项目目录 | `/var/www/yingwu-server` |
+| 项目目录 | `/var/www/demo-server` |
 | 容器运行用户 | `www-data` |
 | MCP Transport | stdio |
 
@@ -110,7 +110,7 @@ web_php85
 Laravel 项目目录为：
 
 ```text
-/var/www/yingwu-server
+/var/www/demo-server
 ```
 
 容器中的 PHP-FPM 和应用进程使用 `www-data` 用户运行，因此启动 MCP 服务时也应使用相同的用户，避免文件权限和运行环境不一致。
@@ -120,7 +120,7 @@ Laravel 项目目录为：
 ```bash
 docker exec -i \
   -u www-data \
-  -w /var/www/yingwu-server \
+  -w /var/www/demo-server \
   web_php85 \
   php artisan boost:mcp
 ```
@@ -163,7 +163,7 @@ Freebuff 项目级 MCP 配置文件路径为：
         "-u",
         "www-data",
         "-w",
-        "/var/www/yingwu-server",
+        "/var/www/demo-server",
         "web_php85",
         "php",
         "-d",
@@ -209,7 +209,7 @@ MCP stdio 通信需要保持标准输入可用，因此不能随意删除这个�
 
 ```json
 "-w",
-"/var/www/yingwu-server"
+"/var/www/demo-server"
 ```
 
 确保 Artisan 命令在正确的 Laravel 项目目录中执行。
@@ -264,7 +264,7 @@ php -d display_errors=0 artisan boost:mcp
 ```bash
 docker exec -i \
   -u www-data \
-  -w /var/www/yingwu-server \
+  -w /var/www/demo-server \
   web_php85 \
   php -d display_errors=0 artisan boost:mcp
 ```
@@ -455,7 +455,7 @@ laravel-boost__get-absolute-url
 ```text
 .ai/
 └── guidelines/
-    └── yingwu-conventions.md
+    └── demo-conventions.md
 ```
 
 文件中可以记录：
