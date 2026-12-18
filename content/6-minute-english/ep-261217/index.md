@@ -1,7 +1,7 @@
 +++
 title = "How to enjoy winter"
-date = "2026-12-17T21:07:12.497Z"
-lastmod = "2026-12-17T21:07:12.497Z"
+date = "2026-12-18T21:03:28.208Z"
+lastmod = "2026-12-18T21:03:28.208Z"
 type = "6-minute-english"
 draft = false
 categories = ["English"]
