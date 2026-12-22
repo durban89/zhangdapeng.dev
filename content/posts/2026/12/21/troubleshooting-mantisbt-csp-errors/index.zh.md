@@ -5,7 +5,7 @@ date = 2026-12-21T14:00:00+08:00
 lastmod = 2026-12-21T14:00:00+08:00
 description = "通过检查 Nginx 配置、统一身份认证、PHP 响应头和 CSP 安全策略，排查 MantisBT 无法加载 Base64 内嵌图片的问题。"
 tags = ["MantisBT", "Nginx", "PHP", "CSP", "Web Security", "Troubleshooting"]
-categories = ["Web Development", "Server Administration"]
+categories = ["Development"]
 draft = false
 
 toc = true
@@ -71,7 +71,7 @@ Content-Security-Policy: default-src 'self'; img-src 'self' data:;
 
 ## 2. 检查 Nginx 网站配置
 
-首先检查 `mantis.qeeniao.com` 对应的 Nginx 虚拟主机配置。
+首先检查 `mantis.demo.com` 对应的 Nginx 虚拟主机配置。
 
 其中比较重要的配置如下：
 
@@ -80,8 +80,8 @@ server {
     listen 443 ssl;
     http2 on;
 
-    server_name mantis.qeeniao.com;
-    root /var/www/mantis.qeeniao.com;
+    server_name mantis.demo.com;
+    root /var/www/mantis.demo.com;
     index index.php;
 
     client_max_body_size 30m;
@@ -133,7 +133,7 @@ server {
         fastcgi_read_timeout 300;
         fastcgi_send_timeout 300;
 
-        fastcgi_pass php7234-internal-qeeniao:9000;
+        fastcgi_pass php7234-internal-demo:9000;
         fastcgi_index index.php;
 
         fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;
@@ -187,7 +187,7 @@ location = /__wechat_auth__ {
 
     include fastcgi_params;
 
-    fastcgi_pass php7234-web-qeeniao:9000;
+    fastcgi_pass php7234-web-demo:9000;
     fastcgi_param SCRIPT_FILENAME /var/www/verify/wechatauth/index.php;
     fastcgi_param QUERY_STRING $query_string;
     fastcgi_param REQUEST_URI $request_uri;
@@ -203,7 +203,7 @@ location = /internal-wechat-auth {
 
     include fastcgi_params;
 
-    fastcgi_pass php7234-web-qeeniao:9000;
+    fastcgi_pass php7234-web-demo:9000;
     fastcgi_param SCRIPT_FILENAME /var/www/verify/wechatauth/index.php;
     fastcgi_param HTTP_HOST $http_host;
     fastcgi_param HTTP_COOKIE $http_cookie;
@@ -291,7 +291,7 @@ header(
 
 ```bash
 grep -rnE "Content-Security-Policy|img-src" \
-    /var/www/mantis.qeeniao.com/
+    /var/www/mantis.demo.com/
 ```
 
 重点关注：
@@ -350,7 +350,7 @@ img-src 'self' data:
 可以使用：
 
 ```bash
-curl -Ik https://mantis.qeeniao.com
+curl -Ik https://mantis.demo.com
 ```
 
 重点查找类似下面的响应头：
@@ -364,7 +364,7 @@ Content-Security-Policy: default-src 'self'; img-src 'self'
 例如，检查认证页面：
 
 ```bash
-curl -Ik "https://mantis.qeeniao.com/__wechat_auth__?action=login_page"
+curl -Ik "https://mantis.demo.com/__wechat_auth__?action=login_page"
 ```
 
 对于需要登录的 MantisBT 页面，可以携带有效的 Session Cookie：
@@ -372,7 +372,7 @@ curl -Ik "https://mantis.qeeniao.com/__wechat_auth__?action=login_page"
 ```bash
 curl -Ik \
     -H "Cookie: YOUR_SESSION_COOKIE" \
-    https://mantis.qeeniao.com/
+    https://mantis.demo.com/
 ```
 
 也可以直接使用浏览器开发者工具检查：
@@ -400,7 +400,7 @@ curl -Ik \
 
 ```nginx
 location ~ ^/([^/]+\.php|css/(common_config|status_config)\.php|api/rest/index\.php)$ {
-    fastcgi_pass php7234-internal-qeeniao:9000;
+    fastcgi_pass php7234-internal-demo:9000;
 }
 ```
 

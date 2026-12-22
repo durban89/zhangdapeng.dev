@@ -12,6 +12,7 @@ toc = true
 
 image = "cover.png"
 image_alt = "Troubleshooting MantisBT CSP errors with Nginx, PHP, and Base64 image security policies."
+
 +++
 
 
