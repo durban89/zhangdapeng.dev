@@ -590,7 +590,7 @@ For example, a background task may produce output similar to:
 ```text
 Running scheduled command:
 (touch /var/www/demo-crontab/storage/framework/schedule-xxx;
-'/usr/local/bin/php' 'artisan' activity:kdhz-update-alipay-order;
+'/usr/local/bin/php' 'artisan' demo:order;
 rm /var/www/demo-crontab/storage/framework/schedule-xxx) > '/dev/null' 2>&1 &
 ```
 

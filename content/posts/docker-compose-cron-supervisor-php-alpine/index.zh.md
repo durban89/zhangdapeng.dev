@@ -617,7 +617,7 @@ storage/framework/schedule-74fd8268da95148d28552dcea52bfb9cc3c1f6e9
 ```text
 Running scheduled command:
 (touch /var/www/demo-crontab/storage/framework/schedule-xxx;
-'/usr/local/bin/php' 'artisan' activity:kdhz-update-alipay-order;
+'/usr/local/bin/php' 'artisan' demo:order;
 rm /var/www/demo-crontab/storage/framework/schedule-xxx) > '/dev/null' 2>&1 &
 ```
 

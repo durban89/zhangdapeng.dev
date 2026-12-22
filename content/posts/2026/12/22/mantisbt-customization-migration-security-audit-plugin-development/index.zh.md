@@ -6,6 +6,7 @@ lastmod = 2026-12-22T10:00:00+08:00
 description = "介绍如何通过官方源码差异对比审计被入侵的旧版 MantisBT 环境，安全迁移业务定制功能，并使用插件替代核心源码修改。"
 tags = ["MantisBT", "PHP", "Security", "Plugin Development", "Code Migration"]
 categories = ["Development"]
+draft = false
 
 toc = true
 

@@ -6,6 +6,7 @@ lastmod = 2026-12-22T10:00:00+08:00
 description = "A practical guide to auditing a compromised MantisBT installation, identifying legacy customizations, migrating historical data, and replacing core modifications with custom plugins."
 tags = ["MantisBT", "PHP", "Security", "Plugin Development", "Migration"]
 categories = ["Development"]
+draft = false
 
 toc = true
 
