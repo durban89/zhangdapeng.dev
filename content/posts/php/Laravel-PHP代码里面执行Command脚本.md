@@ -22,7 +22,7 @@ $minDate = '2019-06-20';
 while($maxDate > $minDate) {
 	$endDate = $maxDate;
 
-	\Artisan::call('daodao:xxxx-ad-xxx-xxx-stat', ['date'=>$endDate]);
+	\Artisan::call('demo:xxxx-ad-xxx-xxx-stat', ['date'=>$endDate]);
 
 	$maxDate = date('Y-m-d', strtotime('-1 day', strtotime($endDate)));
 }
