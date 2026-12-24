@@ -19,7 +19,8 @@ aliases:
 
 先看一下接收到的消息结构体
 
-{% img https://res.cloudinary.com/dy5dvcuc1/image/upload/v1709118226/2024-02-28_18-02.png "" %}
+![](https://res.cloudinary.com/dy5dvcuc1/image/upload/v1709118226/2024-02-28_18-02.png)
+
 
 根据上面的消息可以试着建立如下的结构体
 
