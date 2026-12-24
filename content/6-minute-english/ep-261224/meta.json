@@ -1,0 +1,15 @@
+{
+  "originalAddress": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261224",
+  "title": "What makes a good gift?",
+  "date": "2026-12-24T00:00:00Z",
+  "episodeCode": "261224",
+  "audioUrl": "https://downloads.bbc.co.uk/learningenglish/features/6min/261224_6_minute_english_what_makes_a_good_gift_download_.mp3",
+  "transcriptUrl": "https://downloads.bbc.co.uk/learningenglish/features/6min/261224_6_minute_english_what_makes_a_good_gift_transcript.pdf",
+  "files": {
+    "audio": "tmp/ep-261224/audio.mp3",
+    "transcriptPdf": "tmp/ep-261224/transcript.pdf",
+    "transcriptText": "tmp/ep-261224/transcript.txt",
+    "indexMd": "tmp/ep-261224/index.md"
+  },
+  "fetchedAt": "2026-12-24T21:56:39.692Z"
+}
