@@ -4,7 +4,7 @@ slug = "customize-firefox-edge-appearance-kde-plasma"
 date = 2026-12-10T15:00:00+08:00
 lastmod = 2026-12-10T15:00:00+08:00
 description = "Learn how to remove Firefox window corner rounding and create persistent custom Microsoft Edge themes on KDE Plasma using GTK CSS and Edge Theme Studio."
-categories = ["Linux", "Desktop Customization"]
+categories = ["Linux"]
 tags = ["KDE Plasma", "Firefox", "Microsoft Edge", "GTK3", "Python", "Browser Themes"]
 draft = false
 

@@ -4,7 +4,7 @@ slug = "customize-firefox-edge-appearance-kde-plasma-zh"
 date = 2026-12-10T15:00:00+08:00
 lastmod = 2026-12-10T15:00:00+08:00
 description = "介绍如何在 KDE Plasma 下通过 GTK3 CSS 修改 Firefox 窗口圆角，以及使用 Edge Theme Studio 可视化生成并安装 Microsoft Edge 自定义主题。"
-categories = ["Linux", "Desktop Customization"]
+categories = ["Linux"]
 tags = ["KDE Plasma", "Firefox", "Microsoft Edge", "GTK3", "Python", "浏览器主题"]
 draft = false
 
