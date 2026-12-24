@@ -5,7 +5,7 @@ date = 2026-12-24T10:00:00+08:00
 lastmod = 2026-12-24T10:00:00+08:00
 description = "Learn how to build a modern event system in Laravel 13, including event dispatching, listener auto-discovery, handling multiple events with one listener, and migrating legacy event configurations."
 tags = ["Laravel", "Laravel 13", "PHP", "Events", "Listeners"]
-categories = ["Laravel Development"]
+categories = ["Laravel", "Development"]
 keywords = ["Laravel 13 Events", "Laravel Event Listener", "Event Auto Discovery", "Laravel Event Dispatching", "PHP Union Types"]
 draft = false
 

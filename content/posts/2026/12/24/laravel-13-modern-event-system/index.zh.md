@@ -5,7 +5,7 @@ date = 2026-12-24T10:00:00+08:00
 lastmod = 2026-12-24T10:00:00+08:00
 description = "介绍 Laravel 13 中的事件分发、监听器自动发现、多事件监听、事件注册以及旧项目事件系统的迁移实践。"
 tags = ["Laravel", "PHP", "Laravel 13", "Event", "Listener"]
-categories = ["Laravel", "Backend Development"]
+categories = ["Laravel", "Development"]
 keywords = ["Laravel 13 事件系统", "Laravel Event", "Laravel Listener", "事件自动发现", "Laravel 事件迁移"]
 draft = false
 
