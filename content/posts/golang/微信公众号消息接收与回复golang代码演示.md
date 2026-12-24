@@ -54,7 +54,7 @@ c.BindXML(&receiveData)
 
 来看下回复图文消息的结构
 
-{% img https://res.cloudinary.com/dy5dvcuc1/image/upload/v1709118226/2024-02-28_18-10.png "" %}
+![](https://res.cloudinary.com/dy5dvcuc1/image/upload/v1709118226/2024-02-28_18-10.png)
 
 需要建立如下的结构体
 

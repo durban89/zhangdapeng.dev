@@ -47,7 +47,7 @@ CPU 虚拟化资源独占：Genymotion 通常基于 VirtualBox 进行虚拟化�
 >
 >
 
-{% img https://res.cloudinary.com/dy5dvcuc1/image/upload/v1755848862/gowhich/2025-08-22_15-42.png "" %}
+![](https://res.cloudinary.com/dy5dvcuc1/image/upload/v1755848862/gowhich/2025-08-22_15-42.png)
 
 **解决方案：**
 

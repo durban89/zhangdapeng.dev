@@ -45,22 +45,22 @@ fun filterAndMatch() : Map<String, Int>{
 
 [腾讯元宝](https://yuanbao.tencent.com/)
 
-{% img https://res.cloudinary.com/dy5dvcuc1/image/upload/v1752227861/Fix-URL-capitalization-and-map-domains_1_efeiwr.png "点击查看大图:【腾讯元宝】使用Hunyuan" %}
+![点击查看大图:【腾讯元宝】使用Hunyuan](https://res.cloudinary.com/dy5dvcuc1/image/upload/v1752227861/Fix-URL-capitalization-and-map-domains_1_efeiwr.png)
 
 
 ## 在【豆包】直接使用AI编程
 
 [豆包](https://www.doubao.com/)
 
-{% img https://res.cloudinary.com/dy5dvcuc1/image/upload/v1752227843/www.doubao.com_chat_11870677589888002_1_rfaedr.png "点击查看大图:【豆包】直接使用AI编程" %}
-{% img https://res.cloudinary.com/dy5dvcuc1/image/upload/v1752227843/www.doubao.com_chat_11870677589888002_iktpfu.png "点击查看大图:【豆包】直接使用AI编程" %}
+![点击查看大图:【豆包】直接使用AI编程](https://res.cloudinary.com/dy5dvcuc1/image/upload/v1752227843/www.doubao.com_chat_11870677589888002_1_rfaedr.png)
+![点击查看大图:【豆包】直接使用AI编程](https://res.cloudinary.com/dy5dvcuc1/image/upload/v1752227843/www.doubao.com_chat_11870677589888002_iktpfu.png)
 
 
 ## 在【腾讯元宝】使用DeepSeek
 
 [腾讯元宝](https://yuanbao.tencent.com/)
 
-{% img https://res.cloudinary.com/dy5dvcuc1/image/upload/v1752227853/Fix-URL-capitalization-and-map-domains_2_ggwgpv.png "点击查看大图:【腾讯元宝】使用DeepSeek" %}
+![点击查看大图:【腾讯元宝】使用DeepSeek](https://res.cloudinary.com/dy5dvcuc1/image/upload/v1752227853/Fix-URL-capitalization-and-map-domains_2_ggwgpv.png)
 
 ## 最终选择
 

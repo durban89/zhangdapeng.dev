@@ -21,11 +21,11 @@ aliases:
 
 参数如下
 
-{% img https://res.cloudinary.com/dy5dvcuc1/image/upload/v1710494151/xiaorongmao/24033-x-8224919063099.png "" %}
+![](https://res.cloudinary.com/dy5dvcuc1/image/upload/v1710494151/xiaorongmao/24033-x-8224919063099.png)
 
 返回的参数如下
 
-{% img https://res.cloudinary.com/dy5dvcuc1/image/upload/v1710494151/xiaorongmao/2024-03-15_17-11.png "" %}
+![](https://res.cloudinary.com/dy5dvcuc1/image/upload/v1710494151/xiaorongmao/2024-03-15_17-11.png)
 
 根据以上的文档我们需要建立一个结构体
 

@@ -84,21 +84,21 @@ CMake Error at CMakeLists.txt:102 (find_package):
 
 可以通过 https://packages.ubuntu.com/ 这个网站查到制定版本的Ubuntu对应的库是否存在
 
-{% img https://res.cloudinary.com/dy5dvcuc1/image/upload/v1752805780/2025-07-18_09-56_1_cuuhda.png "点击查看大图: 查询条件" %}
+![点击查看大图: 查询条件](https://res.cloudinary.com/dy5dvcuc1/image/upload/v1752805780/2025-07-18_09-56_1_cuuhda.png)
 
-{% img https://res.cloudinary.com/dy5dvcuc1/image/upload/v1752805780/2025-07-18_09-56_xf5hw2.png "点击查看大图: 查询结果" %}
+![点击查看大图: 查询结果](https://res.cloudinary.com/dy5dvcuc1/image/upload/v1752805780/2025-07-18_09-56_xf5hw2.png)
 
 如果是查询 Shiboken2 这个库 是有的
 
-{% img https://res.cloudinary.com/dy5dvcuc1/image/upload/v1752806228/2025-07-18_10-35_ahcyrw.png "点击查看大图: 查询结果" %}
+![点击查看大图: 查询结果](https://res.cloudinary.com/dy5dvcuc1/image/upload/v1752806228/2025-07-18_10-35_ahcyrw.png)
 
 所以我总结，暂时Ubuntu 24.04 不适合安装 Kde Plasma 6
 
 测试了下 Ubuntu的 24.10 和 25.04 这两个版本是有 Shiboken6 这个库的
 
-{% img https://res.cloudinary.com/dy5dvcuc1/image/upload/v1752806234/2025-07-18_10-36_1_rwtleq.png "点击查看大图: 查询结果" %}
+![点击查看大图: 查询结果](https://res.cloudinary.com/dy5dvcuc1/image/upload/v1752806234/2025-07-18_10-36_1_rwtleq.png)
 
-{% img https://res.cloudinary.com/dy5dvcuc1/image/upload/v1752806230/2025-07-18_10-36_abbvzj.png "点击查看大图: 查询结果" %}
+![点击查看大图: 查询结果](https://res.cloudinary.com/dy5dvcuc1/image/upload/v1752806230/2025-07-18_10-36_abbvzj.png)
 
 等待下个LTS版本吧 24.04是没有希望了，其实也可以升级到 24.10 或者更后面的版本
 

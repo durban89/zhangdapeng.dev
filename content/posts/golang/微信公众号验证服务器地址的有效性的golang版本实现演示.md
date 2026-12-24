@@ -23,7 +23,7 @@ aliases:
 
 首先看下，我们要写的接口具体接收哪些参数
 
-{% img https://res.cloudinary.com/dy5dvcuc1/image/upload/v1709541130/xiaorongmao/2024-03-04_16-12.png "" %}
+![](https://res.cloudinary.com/dy5dvcuc1/image/upload/v1709541130/xiaorongmao/2024-03-04_16-12.png)
 
 从文档的上可以总结出，微信会发送四个参数
 

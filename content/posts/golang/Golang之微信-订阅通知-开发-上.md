@@ -27,7 +27,7 @@ aliases:
 
 这里要说下，需要发什么消息给用户
 
-{% img https://res.cloudinary.com/dy5dvcuc1/image/upload/v1710936271/xiaorongmao/20240320/2024-03-20_19-20.png "" %}
+![](https://res.cloudinary.com/dy5dvcuc1/image/upload/v1710936271/xiaorongmao/20240320/2024-03-20_19-20.png)
 
 前面文章的代码片段
 
@@ -52,7 +52,7 @@ https://mp.weixin.qq.com/mp/subscribemsg?action=get_confirm&appid=xxx&scene=1000
 
 请注意里面的几个参数
 
-{% img https://res.cloudinary.com/dy5dvcuc1/image/upload/v1710936271/xiaorongmao/20240320/2024-03-20_19-31.png "" %}
+![](https://res.cloudinary.com/dy5dvcuc1/image/upload/v1710936271/xiaorongmao/20240320/2024-03-20_19-31.png)
 
 好了到这里，只要消息发出去用户就可以收到了
 
@@ -60,7 +60,7 @@ https://mp.weixin.qq.com/mp/subscribemsg?action=get_confirm&appid=xxx&scene=1000
 
 会返回哪些参数
 
-{% img https://res.cloudinary.com/dy5dvcuc1/image/upload/v1710936271/xiaorongmao/20240320/2024-03-20_19-31_1.png "" %}
+![](https://res.cloudinary.com/dy5dvcuc1/image/upload/v1710936271/xiaorongmao/20240320/2024-03-20_19-31_1.png)
 
 下面看下如何来接收参数
 

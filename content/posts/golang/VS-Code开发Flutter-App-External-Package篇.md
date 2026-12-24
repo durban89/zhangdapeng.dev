@@ -82,7 +82,7 @@ class MyApp extends StatelessWidget {
 }
 ```
 
-{% img https://res.cloudinary.com/dy5dvcuc1/image/upload/v1535639188/xiaorongmao/xrm_web_16_1.png "" %}
+![](https://res.cloudinary.com/dy5dvcuc1/image/upload/v1535639188/xiaorongmao/xrm_web_16_1.png)
 
 
 如果应用程序正在运行，请使用hot reload功能更新正在运行的应用程序。  

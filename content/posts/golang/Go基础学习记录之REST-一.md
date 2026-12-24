@@ -62,9 +62,9 @@ URI用于标识资源，但我们如何确定其特定的表现形式？您将�
 REST的另一个重要原则是系统分层，这意味着一层中的组件无法直接与其他层中的组件交互。  
 这可能会限制系统复杂性并鼓励底层组件的独立性。
 
-{% img https://cdn.xiaorongmao.com/up/golang_web_45_1.png "" %}
+![](https://cdn.xiaorongmao.com/up/golang_web_45_1.png)
 
 当明智地遵守RESTful约束时，可以扩展Web应用程序以适应大量客户端。  
 使用REST架构还可以帮助减少客户端和服务器之间的延迟，简化系统架构并提高子系统端点的可见性。
 
-{% img https://cdn.xiaorongmao.com/up/golang_web_45_2.png "" %}
+![](https://cdn.xiaorongmao.com/up/golang_web_45_2.png)

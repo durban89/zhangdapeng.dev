@@ -24,7 +24,7 @@ REST使用不同的方法来处理资源，具体取决于该资源所需的交�
 许多现有应用程序声称是RESTful但它们实际上并不实现REST。  
 我将这些应用程序分为几个级别，取决于它们实现的HTTP方法。
 
-{% img https://cdn.xiaorongmao.com/up/golang_web_46_1.png "" %}
+![](https://cdn.xiaorongmao.com/up/golang_web_46_1.png)
 
 上图显示了当前在REST中实现的三个级别。  
 在开发自己的应用程序时，您可能不会选择遵循REST的所有规则和约束，因为有时它的规则不适合所有情况。  

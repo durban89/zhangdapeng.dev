@@ -59,11 +59,11 @@ mysql.MasterCon().Where("the_status = ?", 0).First(&wxSubscribe)
 
 进行下一步操作之前先看下需要什么接口，并且接口需要什么参数
 
-{% img https://res.cloudinary.com/dy5dvcuc1/image/upload/v1711605780/xiaorongmao/2024-03-20_19-32.png "" %}
+![](https://res.cloudinary.com/dy5dvcuc1/image/upload/v1711605780/xiaorongmao/2024-03-20_19-32.png)
 
 看下参数的说明
 
-{% img https://res.cloudinary.com/dy5dvcuc1/image/upload/v1711605487/xiaorongmao/2024-03-20_19-32_1.png "" %}
+![](https://res.cloudinary.com/dy5dvcuc1/image/upload/v1711605487/xiaorongmao/2024-03-20_19-32_1.png)
 
 先来获取下token
 
