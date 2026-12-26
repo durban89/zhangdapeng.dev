@@ -1,7 +1,7 @@
 +++
 title = "What makes a good gift?"
-date = "2026-12-25T21:55:26.884Z"
-lastmod = "2026-12-25T21:55:26.884Z"
+date = "2026-12-26T20:46:10.563Z"
+lastmod = "2026-12-26T20:46:10.563Z"
 type = "6-minute-english"
 draft = false
 categories = ["English"]
