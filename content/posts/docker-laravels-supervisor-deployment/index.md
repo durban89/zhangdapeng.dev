@@ -119,7 +119,7 @@ sudo docker run --rm -it \
   -v /mnt/www/m.demo.cc:/var/www/m.demo.cc \
   -w /var/www/m.demo.cc \
   -u $(id -u deploy-user):$(id -g deploy-user) \
-  registry-vpc.cn-hangzhou.aliyuncs.com/demo/web-php-7.2.34:1.0.1 \
+  mirror.aliyuncs.com/demo/web-php-7.2.34:1.0.1 \
   php -d disable_functions="" artisan laravels start
 ```
 

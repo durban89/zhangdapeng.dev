@@ -35,7 +35,7 @@ Assume the existing Docker Compose configuration contains a PHP-FPM service:
 
 ```yaml
 php7234-web-demo:
-  image: registry-vpc.cn-hangzhou.aliyuncs.com/demo/web-php-7.2.34:1.0.1
+  image: mirror.aliyuncs.com/demo/web-php-7.2.34:1.0.1
   container_name: php7234-web-demo
   restart: always
   ulimits:
@@ -54,7 +54,7 @@ Instead of running Cron and queue workers inside this container, create a separa
 
 ```yaml
 php7234-cron-demo:
-  image: registry-vpc.cn-hangzhou.aliyuncs.com/demo/web-php-7.2.34:1.0.1
+  image: mirror.aliyuncs.com/demo/web-php-7.2.34:1.0.1
   container_name: php7234-cron-demo
   restart: always
 
