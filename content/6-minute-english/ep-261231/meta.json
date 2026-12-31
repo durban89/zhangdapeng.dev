@@ -1,0 +1,15 @@
+{
+  "originalAddress": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261231",
+  "title": "Why can alcohol make you anxious?",
+  "date": "2026-12-31T00:00:00Z",
+  "episodeCode": "261231",
+  "audioUrl": "https://downloads.bbc.co.uk/learningenglish/features/6min/261231_6_minute_english_why_can_alcohol_make_you_anxious_download.mp3",
+  "transcriptUrl": "https://downloads.bbc.co.uk/learningenglish/features/6min/261231_6_minute_english_why_can_alcohol_make_you_anxious_transcript.pdf",
+  "files": {
+    "audio": "tmp/ep-261231/audio.mp3",
+    "transcriptPdf": "tmp/ep-261231/transcript.pdf",
+    "transcriptText": "tmp/ep-261231/transcript.txt",
+    "indexMd": "tmp/ep-261231/index.md"
+  },
+  "fetchedAt": "2026-12-31T22:37:06.584Z"
+}
