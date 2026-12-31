@@ -78,10 +78,10 @@ The Docker container was running multiple Laravel projects through Supervisor.
 One project worked normally:
 
 ```ini
-[program:couple-user-register-init-list]
+[program:demouser-register-init-list]
 process_name=%(program_name)s_%(process_num)02d
 
-command=/usr/local/bin/php /var/www/demo2-server-2/artisan queue:work --queue=couple-user-register-init-list --sleep=3 --tries=1 --daemon
+command=/usr/local/bin/php /var/www/demo2-server-2/artisan queue:work --queue=demouser-register-init-list --sleep=3 --tries=1 --daemon
 
 autostart=true
 autorestart=true
